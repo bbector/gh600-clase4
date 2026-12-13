@@ -31,7 +31,7 @@ Comprueba `copilot -p "Responde OK" -s --no-ask-user --model auto`.
 git init -b main
 git add .
 git commit -m "GH600 clase 4"
-gh repo create gh600-clase4 --private --source=. --remote=origin --push
+gh repo create gh600-clase4 --public --source=. --remote=origin --push
 ```
 
 Si ya existe un repo, usa el remoto apropiado.
